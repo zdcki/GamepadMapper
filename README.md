@@ -1,31 +1,40 @@
 # Gamepad Mapper
 
-**Gamepad Mapper** — приложение для Windows, позволяющее использовать геймпад в качестве устройства ввода клавиатуры и мыши.
+**Gamepad Mapper** is a Windows application that allows you to use a gamepad as a keyboard and mouse.
 
-Программа позволяет переназначать кнопки геймпада на клавиши клавиатуры, комбинации клавиш и действия мыши. Также доступно управление курсором с помощью правого стика.
+Remap controller buttons to keyboard keys, key combinations, and mouse actions. Use analog sticks to control keyboard input and mouse movement.
 
-Интерфейс выполнен в тёмном стиле с интерактивной визуализацией геймпада.
+The application features a modern dark interface with an interactive gamepad visualization.
+
+**Author:** [zdcki](https://github.com/zdcki)
+
+---
+
+# Русский
 
 ## Возможности
 
-- **Переназначение кнопок.** Назначение клавиш клавиатуры, комбинаций и действий мыши на кнопки геймпада.
-- **Поддержка мыши.** Левый, правый и средний клики, прокрутка колеса.
-- **Режимы нажатия.** Однократное нажатие и автоматическое повторение с настраиваемым интервалом.
-- **Управление стиками.** Левый стик может управлять клавишами движения, правый стик управляет курсором мыши.
-- **Настройка курсора.** Скорость, мёртвая зона, плавность разгона и выбор осей.
-- **Профили.** Создание, переименование, удаление и переключение между профилями.
-- **Автоматическое переключение профилей.** Можно указать EXE-файл игры, при запуске которой профиль будет активироваться автоматически.
-- **Выбор геймпада.** Автоматическое определение или ручной выбор устройства.
-- **Настройка оформления.** Фиолетовая, синяя и красная цветовые схемы.
+- **Переназначение кнопок** — назначение клавиш клавиатуры и комбинаций на кнопки геймпада.
+- **Поддержка мыши** — левый, правый и средний клики, прокрутка колеса.
+- **Режимы нажатия** — однократное нажатие и автоматическое повторение с настраиваемым интервалом.
+- **Управление стиками** — левый стик может имитировать клавиши движения, правый управляет курсором мыши.
+- **Настройка курсора** — скорость, мёртвая зона, плавность разгона и выбор осей.
+- **Система профилей** — создание, переименование, удаление и переключение между профилями.
+- **Автоматическое переключение профилей** — профиль может активироваться при запуске указанной игры.
+- **Определение геймпада** — автоматический поиск или ручной выбор устройства.
+- **Несколько цветовых тем** — фиолетовая, синяя и красная.
+- **Два языка интерфейса** — русский и английский с переключением непосредственно в приложении.
 
 ## Интерфейс
 
-Главное окно состоит из двух частей:
+Главное окно разделено на две части:
 
-- Слева расположена интерактивная схема геймпада. Можно выбирать кнопки и отслеживать их нажатия.
-- Справа находятся настройки назначений и параметров стиков.
+- Слева находится интерактивная схема геймпада с отображением назначенных действий и нажатий.
+- Справа расположены настройки выбранной кнопки и параметры аналоговых стиков.
 
-## Управление
+Интерфейс поддерживает переключение русского и английского языков. Выбранный язык сохраняется между запусками.
+
+## Горячие клавиши
 
 | Действие | Сочетание |
 |---|---|
@@ -33,21 +42,21 @@
 | Пауза / продолжить | PS + Options |
 | Следующий профиль | PS + Share |
 
-Программа также доступна через значок в системном трее.
+Приложение также управляется через системный трей.
 
 ## Установка
 
 1. Скачайте архив из раздела **Releases**.
-2. Распакуйте его в удобную папку.
+2. Распакуйте его в любую папку.
 3. Убедитесь, что установлен Microsoft Edge WebView2 Runtime.
 4. Запустите `gamepad_mapper.exe`.
 5. Подключите геймпад и настройте назначения.
 
-Если WebView2 Runtime отсутствует, его можно установить с официального сайта Microsoft:
+Если WebView2 Runtime отсутствует, скачайте его с официального сайта:
 
 https://developer.microsoft.com/microsoft-edge/webview2/
 
-## Требования
+## Системные требования
 
 - Windows 10 / Windows 11 (64-bit).
 - Microsoft Edge WebView2 Runtime.
@@ -57,9 +66,9 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 
 ## Настройки
 
-Настройки и профили сохраняются в `config.json`, расположенном рядом с EXE.
+Настройки, назначения кнопок, профили и выбранный язык сохраняются в `config.json`, расположенном рядом с EXE.
 
-Для сброса настроек можно закрыть программу и удалить этот файл. При следующем запуске будут созданы настройки по умолчанию.
+Для сброса настроек закройте приложение и удалите `config.json`. При следующем запуске будут созданы настройки по умолчанию.
 
 ## Используемые технологии
 
@@ -69,9 +78,76 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 - JavaScript
 - Microsoft Edge WebView2
 
-## Автор
+---
 
-**zdcki**
+# English
 
-GitHub: https://github.com/zdcki
+## Features
 
+- **Button remapping** — assign keyboard keys and key combinations to gamepad buttons.
+- **Mouse support** — left, right, and middle clicks, as well as mouse wheel scrolling.
+- **Input modes** — single press and automatic repeat with a configurable interval.
+- **Analog stick controls** — use the left stick for keyboard movement and the right stick to control the mouse cursor.
+- **Cursor customization** — adjust cursor speed, deadzone, acceleration curve, and axis mapping.
+- **Profile system** — create, rename, delete, and switch between profiles.
+- **Automatic profile switching** — a profile can activate automatically when its assigned game is running.
+- **Gamepad detection** — automatically detect a connected controller or select one manually.
+- **Multiple color themes** — violet, blue, and red.
+- **Bilingual interface** — switch between Russian and English directly inside the application.
+
+## Interface
+
+The main window is divided into two sections:
+
+- The left side contains an interactive gamepad visualization showing assigned actions and button inputs.
+- The right side contains button remapping controls and analog stick settings.
+
+The interface supports Russian and English. Your selected language is saved and restored when the application starts again.
+
+## Hotkeys
+
+| Action | Shortcut |
+|---|---|
+| Pause / Resume | Ctrl + Alt + P |
+| Pause / Resume | PS + Options |
+| Next profile | PS + Share |
+
+The application can also be controlled through the system tray.
+
+## Installation
+
+1. Download the archive from the **Releases** section.
+2. Extract it to any folder.
+3. Make sure Microsoft Edge WebView2 Runtime is installed.
+4. Run `gamepad_mapper.exe`.
+5. Connect your gamepad and configure your button mappings.
+
+If WebView2 Runtime is missing, download it from Microsoft's official website:
+
+https://developer.microsoft.com/microsoft-edge/webview2/
+
+## System Requirements
+
+- Windows 10 / Windows 11 (64-bit).
+- Microsoft Edge WebView2 Runtime.
+- A compatible gamepad.
+
+AutoHotkey is not required to run the compiled EXE.
+
+## Configuration
+
+Settings, button mappings, profiles, and the selected interface language are stored in `config.json`, located next to the executable.
+
+To reset the application, close it and delete `config.json`. Default settings will be generated the next time the application starts.
+
+## Built With
+
+- AutoHotkey v2
+- HTML
+- CSS
+- JavaScript
+- Microsoft Edge WebView2
+
+---
+
+**Created by [zdcki](https://github.com/zdcki)**
