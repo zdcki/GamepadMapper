@@ -1,16 +1,18 @@
 # Gamepad Mapper
 
-**Gamepad Mapper** is a Windows application that allows you to use a gamepad as a keyboard and mouse.
-
-Remap controller buttons to keyboard keys, key combinations, and mouse actions. Use analog sticks to control keyboard input and mouse movement.
-
-The application features a modern dark interface with an interactive gamepad visualization.
-
-**Author:** [zdcki](https://github.com/zdcki)
+**Язык:** [Русский](#russian) | [English](#english)
 
 ---
 
+<a id="russian"></a>
+
 # Русский
+
+**Gamepad Mapper** — приложение для Windows, позволяющее использовать геймпад в качестве клавиатуры и мыши.
+
+Переназначайте кнопки контроллера на клавиши клавиатуры, комбинации клавиш и действия мыши. Используйте аналоговые стики для управления клавиатурным вводом и перемещения курсора.
+
+Приложение имеет современный тёмный интерфейс с интерактивной визуализацией геймпада.
 
 ## Возможности
 
@@ -20,9 +22,9 @@ The application features a modern dark interface with an interactive gamepad vis
 - **Управление стиками** — левый стик может имитировать клавиши движения, правый управляет курсором мыши.
 - **Настройка курсора** — скорость, мёртвая зона, плавность разгона и выбор осей.
 - **Система профилей** — создание, переименование, удаление и переключение между профилями.
-- **Автоматическое переключение профилей** — профиль может активироваться при запуске указанной игры.
+- **Автоматическое переключение профилей** — профиль активируется при запуске указанной игры.
 - **Определение геймпада** — автоматический поиск или ручной выбор устройства.
-- **Несколько цветовых тем** — фиолетовая, синяя и красная.
+- **Цветовые темы** — фиолетовая, синяя и красная.
 - **Два языка интерфейса** — русский и английский с переключением непосредственно в приложении.
 
 ## Интерфейс
@@ -30,9 +32,9 @@ The application features a modern dark interface with an interactive gamepad vis
 Главное окно разделено на две части:
 
 - Слева находится интерактивная схема геймпада с отображением назначенных действий и нажатий.
-- Справа расположены настройки выбранной кнопки и параметры аналоговых стиков.
+- Справа расположены настройки назначений кнопок и параметры аналоговых стиков.
 
-Интерфейс поддерживает переключение русского и английского языков. Выбранный язык сохраняется между запусками.
+Язык интерфейса переключается непосредственно в верхней панели приложения.
 
 ## Горячие клавиши
 
@@ -52,7 +54,7 @@ The application features a modern dark interface with an interactive gamepad vis
 4. Запустите `gamepad_mapper.exe`.
 5. Подключите геймпад и настройте назначения.
 
-Если WebView2 Runtime отсутствует, скачайте его с официального сайта:
+Если WebView2 Runtime отсутствует, скачайте его с официального сайта Microsoft:
 
 https://developer.microsoft.com/microsoft-edge/webview2/
 
@@ -68,7 +70,7 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 
 Настройки, назначения кнопок, профили и выбранный язык сохраняются в `config.json`, расположенном рядом с EXE.
 
-Для сброса настроек закройте приложение и удалите `config.json`. При следующем запуске будут созданы настройки по умолчанию.
+Для полного сброса настроек закройте приложение и удалите `config.json`. При следующем запуске будут созданы настройки по умолчанию.
 
 ## Используемые технологии
 
@@ -80,7 +82,15 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 
 ---
 
+<a id="english"></a>
+
 # English
+
+**Gamepad Mapper** is a Windows application that allows you to use a gamepad as a keyboard and mouse.
+
+Remap controller buttons to keyboard keys, key combinations, and mouse actions. Use analog sticks to control keyboard input and mouse movement.
+
+The application features a modern dark interface with an interactive gamepad visualization.
 
 ## Features
 
@@ -90,9 +100,9 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 - **Analog stick controls** — use the left stick for keyboard movement and the right stick to control the mouse cursor.
 - **Cursor customization** — adjust cursor speed, deadzone, acceleration curve, and axis mapping.
 - **Profile system** — create, rename, delete, and switch between profiles.
-- **Automatic profile switching** — a profile can activate automatically when its assigned game is running.
+- **Automatic profile switching** — profiles activate automatically when their assigned game is running.
 - **Gamepad detection** — automatically detect a connected controller or select one manually.
-- **Multiple color themes** — violet, blue, and red.
+- **Color themes** — violet, blue, and red.
 - **Bilingual interface** — switch between Russian and English directly inside the application.
 
 ## Interface
@@ -102,7 +112,7 @@ The main window is divided into two sections:
 - The left side contains an interactive gamepad visualization showing assigned actions and button inputs.
 - The right side contains button remapping controls and analog stick settings.
 
-The interface supports Russian and English. Your selected language is saved and restored when the application starts again.
+The interface language can be switched directly from the application header.
 
 ## Hotkeys
 
@@ -132,13 +142,13 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 - Microsoft Edge WebView2 Runtime.
 - A compatible gamepad.
 
-AutoHotkey is not required to run the compiled EXE.
+AutoHotkey does not need to be installed to run the compiled EXE.
 
 ## Configuration
 
 Settings, button mappings, profiles, and the selected interface language are stored in `config.json`, located next to the executable.
 
-To reset the application, close it and delete `config.json`. Default settings will be generated the next time the application starts.
+To completely reset the application, close it and delete `config.json`. Default settings will be generated the next time the application starts.
 
 ## Built With
 
